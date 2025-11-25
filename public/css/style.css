@@ -1,0 +1,146 @@
+/* 1. Thiết lập chung (Reset và Box Model) */
+* {
+    box-sizing: border-box; /* Giúp padding và border không làm tăng kích thước phần tử */
+    margin: 0;
+    padding: 0;
+}
+
+/* 2. Định dạng Body (Nền và Căn giữa) */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6; /* Màu nền nhẹ */
+    display: flex;
+    justify-content: center; /* Căn giữa theo chiều ngang */
+    align-items: center; /* Căn giữa theo chiều dọc */
+    min-height: 100vh; /* Đảm bảo body chiếm toàn bộ chiều cao màn hình */
+}
+
+/* 3. Định dạng Container Đăng nhập */
+.login-container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 10px; /* Góc bo tròn */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* Tạo hiệu ứng đổ bóng 3D nhẹ */
+    width: 100%;
+    max-width: 400px; /* Giới hạn chiều rộng tối đa */
+    text-align: center;
+}
+
+/* 4. Định dạng Tiêu đề (Header) */
+header h2 {
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+header p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+/* 5. Định dạng Nhóm Input */
+.input-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #555;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #007bff; /* Màu xanh khi focus */
+    outline: none; /* Bỏ viền mặc định của trình duyệt */
+}
+
+/* 6. Định dạng Nút Đăng nhập */
+.login-button {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff; /* Màu xanh dương chủ đạo */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+
+.login-button:hover {
+    background-color: #0056b3; /* Màu đậm hơn khi di chuột */
+}
+
+/* 7. Định dạng Footer và Liên kết Đăng ký */
+footer {
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid #eee; /* Đường kẻ phân cách */
+}
+
+footer p {
+    color: #666;
+    margin-bottom: 10px;
+}
+
+footer a {
+    color: #007bff;
+    text-decoration: none; /* Bỏ gạch chân mặc định */
+    font-weight: bold;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* 8. Định dạng Đăng nhập Mạng Xã hội */
+.social-login {
+    margin-top: 15px;
+}
+
+.social-login p {
+    margin-bottom: 10px;
+    color: #888;
+}
+
+.google-login, .facebook-login {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.google-login {
+    background-color: #db4437; /* Màu Google */
+    color: white;
+}
+
+.facebook-login {
+    background-color: #4267b2; /* Màu Facebook */
+    color: white;
+}
+
+.google-login:hover {
+    background-color: #c33d31;
+}
+
+.facebook-login:hover {
+    background-color: #385591;
+}

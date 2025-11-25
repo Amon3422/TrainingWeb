@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bộ Sưu Tập Cá Nhân</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Hiệu ứng khi di chuột */
+        .photo-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+        .photo-card {
+            transition: all 0.3s ease;
+        }
+        /* Tạo khung đúng tỷ lệ ảnh của bạn (499 / 819).
+           Bất kỳ ảnh nào bỏ vào đây sẽ giữ đúng khung hình dọc này.
+        */
+        .custom-portrait-ratio {
+            aspect-ratio: 499 / 819; 
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans">
+
+    <header class="bg-white shadow sticky top-0 z-30">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-indigo-700 tracking-tight">Bộ Sưu Tập</h1>
+            <span class="text-xs font-medium px-3 py-1 bg-gray-100 rounded-full text-gray-500">Size chuẩn: 499x819</span>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8 space-y-12">
+
+        <section>
+            <div class="flex items-center space-x-3 mb-6 pb-2 border-b border-pink-200">
+                <span class="bg-pink-500 text-white w-8 h-8 flex items-center justify-center rounded-full text-sm font-bold">1</span>
+                <h2 class="text-xl font-bold text-gray-800">Vòng 1 Yêu Thích</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+                <div class="photo-card bg-white p-2 rounded-lg shadow border border-gray-100">
+                    <div class="custom-portrait-ratio w-full bg-slate-900 rounded overflow-hidden relative">
+                        <img src="images/ainguyen1.jpg" 
+                             alt="Ảnh 1" 
+                             class="w-full h-full object-contain">
+                    </div>
+                    <div class="mt-3 text-center">
+                        <p class="text-sm font-semibold text-gray-700">Ảnh số 1</p>
+                    </div>
+                </div>
+
+                <div class="photo-card bg-white p-2 rounded-lg shadow border border-gray-100">
+                    <div class="custom-portrait-ratio w-full bg-slate-900 rounded overflow-hidden relative">
+                        <img src="images/ainguyen3.jpg" 
+                             alt="Ảnh 2" 
+                             class="w-full h-full object-contain">
+                    </div>
+                    <div class="mt-3 text-center">
+                        <p class="text-sm font-semibold text-gray-700">Ảnh số 2</p>
+                    </div>
+                </div>
+
+                <div class="photo-card bg-white p-2 rounded-lg shadow border border-gray-100">
+                    <div class="custom-portrait-ratio w-full bg-slate-900 rounded overflow-hidden relative">
+                        <img src="images/ainguyen2.jpeg" 
+                             alt="Ảnh 3" 
+                             class="w-full h-full object-contain">
+                    </div>
+                    <div class="mt-3 text-center">
+                        <p class="text-sm font-semibold text-gray-700">Ảnh số 3</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="flex items-center space-x-3 mb-6 pb-2 border-b border-purple-200">
+                <span class="bg-purple-500 text-white w-8 h-8 flex items-center justify-center rounded-full text-sm font-bold">3</span>
+                <h2 class="text-xl font-bold text-gray-800">Vòng 3 Yêu Thích</h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+                <div class="photo-card bg-white p-2 rounded-lg shadow border border-gray-100">
+                    <div class="custom-portrait-ratio w-full bg-slate-900 rounded overflow-hidden relative">
+                        <img src="images/tradao3.png" alt="Ảnh 1" class="w-full h-full object-contain">
+                    </div>
+                    <div class="mt-3 text-center">
+                        <p class="text-sm font-semibold text-gray-700">Góc nhìn 1</p>
+                    </div>
+                </div>
+
+                <div class="photo-card bg-white p-2 rounded-lg shadow border border-gray-100">
+                    <div class="custom-portrait-ratio w-full bg-slate-900 rounded overflow-hidden relative">
+                        <img src="images/tradao.png" alt="Ảnh 2" class="w-full h-full object-contain">
+                    </div>
+                    <div class="mt-3 text-center">
+                        <p class="text-sm font-semibold text-gray-700">Góc nhìn 2</p>
+                    </div>
+                </div>
+
+                <div class="photo-card bg-white p-2 rounded-lg shadow border border-gray-100">
+                    <div class="custom-portrait-ratio w-full bg-slate-900 rounded overflow-hidden relative">
+                        <img src="images/tradao2.png" alt="Ảnh 3" class="w-full h-full object-contain">
+                    </div>
+                    <div class="mt-3 text-center">
+                        <p class="text-sm font-semibold text-gray-700">Góc nhìn 3</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="flex items-center space-x-3 mb-6 pb-2 border-b border-indigo-200">
+                <span class="bg-indigo-500 text-white w-8 h-8 flex items-center justify-center rounded-full text-sm font-bold">ALL</span>
+                <h2 class="text-xl font-bold text-gray-800">Tổng Hợp Yêu Thích</h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+                <div class="photo-card bg-white p-2 rounded-lg shadow border border-gray-100">
+                    <div class="custom-portrait-ratio w-full bg-slate-900 rounded overflow-hidden relative">
+                        <img src="images/anhchau3.jpg" alt="Ảnh 1" class="w-full h-full object-contain">
+                    </div>
+                    <div class="mt-3 text-center">
+                        <p class="text-sm font-semibold text-gray-700">Toàn thân 1</p>
+                    </div>
+                </div>
+
+                <div class="photo-card bg-white p-2 rounded-lg shadow border border-gray-100">
+                    <div class="custom-portrait-ratio w-full bg-slate-900 rounded overflow-hidden relative">
+                        <img src="images/anhchau2.jpg" alt="Ảnh 2" class="w-full h-full object-contain">
+                    </div>
+                    <div class="mt-3 text-center">
+                        <p class="text-sm font-semibold text-gray-700">Toàn thân 2</p>
+                    </div>
+                </div>
+
+                <div class="photo-card bg-white p-2 rounded-lg shadow border border-gray-100">
+                    <div class="custom-portrait-ratio w-full bg-slate-900 rounded overflow-hidden relative">
+                        <img src="images/aichau1.png" alt="Ảnh 3" class="w-full h-full object-contain">
+                    </div>
+                    <div class="mt-3 text-center">
+                        <p class="text-sm font-semibold text-gray-700">Toàn thân 3</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>
