@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Training Web | Authentication Platform</title>
+    
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .feature-card {
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .feature-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <i class="fas fa-shield-alt text-indigo-600 text-2xl mr-2"></i>
+                    <span class="text-xl font-bold text-gray-900">Training Web</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#features" class="text-gray-600 hover:text-indigo-600 transition">Features</a>
+                    <a href="#tech" class="text-gray-600 hover:text-indigo-600 transition">Technology</a>
+                    <a href="#about" class="text-gray-600 hover:text-indigo-600 transition">About</a>
+                    <div class="flex gap-3">
+                        <a href="/login" class="text-indigo-600 hover:text-indigo-800 font-medium transition">Login</a>
+                        <a href="/signup" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition">Sign Up</a>
+                    </div>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden text-gray-600">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-4 pt-2 pb-4 space-y-2">
+                <a href="#features" class="block py-2 text-gray-600 hover:text-indigo-600">Features</a>
+                <a href="#tech" class="block py-2 text-gray-600 hover:text-indigo-600">Technology</a>
+                <a href="#about" class="block py-2 text-gray-600 hover:text-indigo-600">About</a>
+                <a href="/login" class="block py-2 text-indigo-600 font-medium">Login</a>
+                <a href="/signup" class="block py-2 bg-indigo-600 text-white text-center rounded-lg">Sign Up</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 gradient-bg text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <div class="inline-flex items-center bg-white/10 backdrop-blur-sm rounded-full px-4 py-2 mb-6">
+                    <i class="fas fa-lock text-yellow-300 mr-2"></i>
+                    <span class="text-sm">Secure Authentication Platform</span>
+                </div>
+                <h1 class="text-4xl md:text-6xl font-bold mb-6">
+                    Modern Authentication<br/>Built Right
+                </h1>
+                <p class="text-xl text-indigo-100 mb-8 max-w-2xl mx-auto">
+                    A full-stack authentication system featuring local and OAuth login, 
+                    built with Node.js, Express, and PostgreSQL.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="/signup" class="bg-white text-indigo-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition flex items-center justify-center">
+                        <i class="fas fa-rocket mr-2"></i>
+                        Get Started
+                    </a>
+                    <a href="#features" class="bg-transparent border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white/10 transition flex items-center justify-center">
+                        <i class="fas fa-info-circle mr-2"></i>
+                        Learn More
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-indigo-600 font-semibold">FEATURES</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-2">Everything You Need</h2>
+                <p class="text-gray-600 mt-4 max-w-2xl mx-auto">
+                    A complete authentication solution with security and user experience in mind
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="feature-card bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
+                    <div class="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-user-lock text-indigo-600 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Local Authentication</h3>
+                    <p class="text-gray-600">Secure username/password login with bcrypt encryption</p>
+                </div>
+
+                <div class="feature-card bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fab fa-google text-blue-600 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">OAuth Integration</h3>
+                    <p class="text-gray-600">Sign in with Google using OAuth 2.0 protocol</p>
+                </div>
+
+                <div class="feature-card bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
+                    <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-database text-green-600 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">PostgreSQL Database</h3>
+                    <p class="text-gray-600">Robust data persistence with relational database</p>
+                </div>
+
+                <div class="feature-card bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
+                    <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-shield-alt text-purple-600 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Protected Routes</h3>
+                    <p class="text-gray-600">Session-based authorization and access control</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section id="tech" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-indigo-600 font-semibold">TECHNOLOGY</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-2">Built With Modern Tools</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-200">
+                    <div class="flex items-center mb-4">
+                        <i class="fab fa-node-js text-green-600 text-3xl mr-3"></i>
+                        <h3 class="text-xl font-bold text-gray-900">Backend</h3>
+                    </div>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>Node.js & Express</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>Passport.js</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>Express Session</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>bcrypt Encryption</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-200">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-database text-blue-600 text-3xl mr-3"></i>
+                        <h3 class="text-xl font-bold text-gray-900">Database</h3>
+                    </div>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-center"><i class="fas fa-check text-blue-500 mr-2"></i>PostgreSQL</li>
+                        <li class="flex items-center"><i class="fas fa-check text-blue-500 mr-2"></i>User Management</li>
+                        <li class="flex items-center"><i class="fas fa-check text-blue-500 mr-2"></i>Session Storage</li>
+                        <li class="flex items-center"><i class="fas fa-check text-blue-500 mr-2"></i>Data Persistence</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-200">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-lock text-purple-600 text-3xl mr-3"></i>
+                        <h3 class="text-xl font-bold text-gray-900">Security</h3>
+                    </div>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-center"><i class="fas fa-check text-purple-500 mr-2"></i>Password Hashing</li>
+                        <li class="flex items-center"><i class="fas fa-check text-purple-500 mr-2"></i>Session Management</li>
+                        <li class="flex items-center"><i class="fas fa-check text-purple-500 mr-2"></i>OAuth 2.0</li>
+                        <li class="flex items-center"><i class="fas fa-check text-purple-500 mr-2"></i>CSRF Protection</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="text-indigo-600 font-semibold">ABOUT</span>
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-2 mb-6">Project Purpose</h2>
+            <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                This project demonstrates a production-ready authentication system with both traditional 
+                and modern login methods. It showcases best practices in security, database design, 
+                and full-stack development.
+            </p>
+            <div class="grid md:grid-cols-3 gap-6 text-center">
+                <div>
+                    <div class="text-4xl font-bold text-indigo-600 mb-2">100%</div>
+                    <div class="text-gray-600">Secure</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-indigo-600 mb-2">2</div>
+                    <div class="text-gray-600">Auth Methods</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-indigo-600 mb-2">Open</div>
+                    <div class="text-gray-600">Source</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 gradient-bg text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">Ready to Get Started?</h2>
+            <p class="text-xl text-indigo-100 mb-8">
+                Create your account and experience secure authentication
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="/signup" class="bg-white text-indigo-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition">
+                    Create Account
+                </a>
+                <a href="/login" class="bg-transparent border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white/10 transition">
+                    Sign In
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="flex items-center mb-4 md:mb-0">
+                    <i class="fas fa-shield-alt text-indigo-400 text-xl mr-2"></i>
+                    <span class="text-white font-bold">Training Web</span>
+                </div>
+                <p class="text-sm text-center">
+                    © 2026 Training Web. Built with Node.js, Express & PostgreSQL
+                </p>
+                <div class="flex gap-4 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-white transition"><i class="fab fa-github text-xl"></i></a>
+                    <a href="#" class="hover:text-white transition"><i class="fab fa-linkedin text-xl"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                mobileMenu.classList.add('hidden');
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
